@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.65] - 2026-11-30
+
+### Changed
+
+- Updated and pinned the bundled aidevops CLI to `3.39.298`.
+
 ## [0.1.64] - 2026-11-29
 
 ### Changed
