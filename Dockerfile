@@ -5,7 +5,9 @@ LABEL org.opencontainers.image.source="https://github.com/marcusquinn/aidevops-c
 # ============================================
 # System dependencies
 # ============================================
-RUN apt-get update && apt-get install -y --no-install-recommends \
+# The pinned base ships an unused Redis apt source whose InRelease key is absent.
+RUN rm -f /etc/apt/sources.list.d/redis.list \
+    && apt-get update && apt-get install -y --no-install-recommends \
     jq \
     ripgrep \
     && rm -rf /var/lib/apt/lists/*
