@@ -3,22 +3,22 @@
   <style>.bg{fill:#ffffff}.track{fill:#eaecef}.lbl{fill:#24292f}.pct{fill:#57606a}@media (prefers-color-scheme: dark){.bg{fill:#0d1117}.track{fill:#30363d}.lbl{fill:#e6edf3}.pct{fill:#8b949e}}</style>
   <rect class="bg" width="520" height="96"/>
   <rect class="track" x="20" y="10" width="480" height="14" rx="3"/>
-  <rect x="20" y="10" width="284" height="14" fill="#292929"/>
-  <rect x="304" y="10" width="99" height="14" fill="#083fa1"/>
-  <rect x="403" y="10" width="43" height="14" fill="#89e051"/>
-  <rect x="446" y="10" width="38" height="14" fill="#f1e05a"/>
-  <rect x="484" y="10" width="10" height="14" fill="#cb171e"/>
-  <rect x="494" y="10" width="6" height="14" fill="#384d54"/>
+  <rect x="20" y="10" width="287" height="14" fill="#292929"/>
+  <rect x="307" y="10" width="98" height="14" fill="#083fa1"/>
+  <rect x="405" y="10" width="42" height="14" fill="#89e051"/>
+  <rect x="447" y="10" width="38" height="14" fill="#f1e05a"/>
+  <rect x="485" y="10" width="10" height="14" fill="#cb171e"/>
+  <rect x="495" y="10" width="5" height="14" fill="#384d54"/>
   <rect x="20" y="34" width="10" height="10" rx="2" fill="#292929"/>
-  <text x="34" y="44" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" class="lbl">JSON <tspan class="pct">59.3%</tspan></text>
+  <text x="34" y="44" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" class="lbl">JSON <tspan class="pct">59.8%</tspan></text>
   <rect x="270" y="34" width="10" height="10" rx="2" fill="#083fa1"/>
-  <text x="284" y="44" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" class="lbl">Markdown <tspan class="pct">20.7%</tspan></text>
+  <text x="284" y="44" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" class="lbl">Markdown <tspan class="pct">20.4%</tspan></text>
   <rect x="20" y="50" width="10" height="10" rx="2" fill="#89e051"/>
-  <text x="34" y="60" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" class="lbl">Shell <tspan class="pct">9.1%</tspan></text>
+  <text x="34" y="60" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" class="lbl">Shell <tspan class="pct">8.9%</tspan></text>
   <rect x="270" y="50" width="10" height="10" rx="2" fill="#f1e05a"/>
-  <text x="284" y="60" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" class="lbl">JavaScript <tspan class="pct">8.1%</tspan></text>
+  <text x="284" y="60" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" class="lbl">JavaScript <tspan class="pct">8.0%</tspan></text>
   <rect x="20" y="66" width="10" height="10" rx="2" fill="#cb171e"/>
-  <text x="34" y="76" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" class="lbl">YAML <tspan class="pct">2.2%</tspan></text>
+  <text x="34" y="76" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" class="lbl">YAML <tspan class="pct">2.1%</tspan></text>
   <rect x="270" y="66" width="10" height="10" rx="2" fill="#384d54"/>
   <text x="284" y="76" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" class="lbl">Dockerfile <tspan class="pct">0.7%</tspan></text>
 </svg>
